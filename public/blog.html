@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog — AI Automation Insights | Girish.AI</title>
+    <meta name="description"
+        content="Insights on AI automation, n8n workflows, RAG systems, and building a solopreneur AI business.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments) } gtag('js', new Date()); gtag('config', 'G-XXXXXXXXXX');</script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <a href="index.html" class="logo">Girish<span>.</span>AI</a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="demo.html">Demo</a>
+                <a href="case-studies.html">Case Studies</a>
+                <a href="support.html">Support</a>
+                <a href="blog.html" class="active">Blog</a>
+                <a href="support.html#contact" class="btn btn--primary nav-cta">Get in Touch</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Blog</h1>
+            <p class="subtitle">Insights on AI automation, n8n workflows, RAG systems, and building in public.</p>
+        </div>
+    </section>
+
+    <main>
+        <section class="section">
+            <div class="container">
+
+                <!-- Filter Pills -->
+                <div class="filter-pills reveal">
+                    <button class="filter-pill active" data-category="all">All Posts</button>
+                    <button class="filter-pill" data-category="automation">Automation</button>
+                    <button class="filter-pill" data-category="rag">RAG Systems</button>
+                    <button class="filter-pill" data-category="business">Business</button>
+                    <button class="filter-pill" data-category="tutorial">Tutorials</button>
+                </div>
+
+                <div class="grid grid--auto stagger">
+
+                    <!-- Featured Post -->
+                    <article class="blog-card blog-card--featured" data-category="automation">
+                        <div class="blog-card__image">
+                            <img src="images/hero-background.png" alt="Why n8n is the Future of Automation"
+                                onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'placeholder-icon\'>⚡</div>'">
+                        </div>
+                        <div class="blog-card__body">
+                            <div class="blog-card__meta">
+                                <span class="tag">Automation</span>
+                                <span>Feb 15, 2026</span>
+                                <span>8 min read</span>
+                            </div>
+                            <h3>Why n8n is the Future of Business Automation (And Why I Bet My Career On It)</h3>
+                            <p>After building 50+ automation workflows across Zapier, Make, and n8n — here's why n8n won
+                                as my platform of choice. The open-source, self-hostable architecture, combined with
+                                code-level flexibility, makes it the clear winner for serious automation work.</p>
+                            <a href="#" class="card-link">Read Article →</a>
+                        </div>
+                    </article>
+
+                    <!-- Post 2 -->
+                    <article class="blog-card" data-category="rag">
+                        <div class="blog-card__image">
+                            <div class="placeholder-icon">🔍</div>
+                        </div>
+                        <div class="blog-card__body">
+                            <div class="blog-card__meta">
+                                <span class="tag">RAG Systems</span>
+                                <span>Feb 8, 2026</span>
+                                <span>12 min read</span>
+                            </div>
+                            <h3>Building RAG Systems That Actually Work: Lessons from 10 Production Deployments</h3>
+                            <p>Most RAG tutorials show you the happy path. Here's what breaks in production — and how to
+                                fix it. Chunking strategies, embedding model selection, and the secret sauce of agentic
+                                retrieval.</p>
+                            <a href="#" class="card-link">Read Article →</a>
+                        </div>
+                    </article>
+
+                    <!-- Post 3 -->
+                    <article class="blog-card" data-category="business">
+                        <div class="blog-card__image">
+                            <div class="placeholder-icon">💰</div>
+                        </div>
+                        <div class="blog-card__body">
+                            <div class="blog-card__meta">
+                                <span class="tag">Business</span>
+                                <span>Jan 28, 2026</span>
+                                <span>6 min read</span>
+                            </div>
+                            <h3>From Side Project to ₹1 Cr/Year: My Roadmap as an AI Solopreneur</h3>
+                            <p>Breaking down the math, the strategy, and the micro-SaaS products I'm building to hit ₹1
+                                crore annual revenue through AI automation work.</p>
+                            <a href="#" class="card-link">Read Article →</a>
+                        </div>
+                    </article>
+
+                    <!-- Post 4 -->
+                    <article class="blog-card" data-category="tutorial">
+                        <div class="blog-card__image">
+                            <div class="placeholder-icon">📋</div>
+                        </div>
+                        <div class="blog-card__body">
+                            <div class="blog-card__meta">
+                                <span class="tag">Tutorial</span>
+                                <span>Jan 20, 2026</span>
+                                <span>15 min read</span>
+                            </div>
+                            <h3>Build a Lead Scoring System with n8n in 30 Minutes</h3>
+                            <p>Step-by-step tutorial: connect your CRM, define scoring signals, build the automation
+                                workflow, and deploy — all with zero code using n8n's visual editor.</p>
+                            <a href="#" class="card-link">Read Article →</a>
+                        </div>
+                    </article>
+
+                    <!-- Post 5 -->
+                    <article class="blog-card" data-category="rag">
+                        <div class="blog-card__image">
+                            <div class="placeholder-icon">🤖</div>
+                        </div>
+                        <div class="blog-card__body">
+                            <div class="blog-card__meta">
+                                <span class="tag">RAG Systems</span>
+                                <span>Jan 12, 2026</span>
+                                <span>10 min read</span>
+                            </div>
+                            <h3>Agentic RAG vs. Naive RAG: Why Your Chatbot Needs Agency</h3>
+                            <p>The difference between simple retrieve-and-generate and multi-step agentic retrieval. How
+                                adding planning and self-reflection makes RAG systems 3x more accurate.</p>
+                            <a href="#" class="card-link">Read Article →</a>
+                        </div>
+                    </article>
+
+                    <!-- Post 6 -->
+                    <article class="blog-card" data-category="automation">
+                        <div class="blog-card__image">
+                            <div class="placeholder-icon">🔄</div>
+                        </div>
+                        <div class="blog-card__body">
+                            <div class="blog-card__meta">
+                                <span class="tag">Automation</span>
+                                <span>Jan 5, 2026</span>
+                                <span>7 min read</span>
+                            </div>
+                            <h3>5 n8n Workflow Patterns Every Business Should Automate First</h3>
+                            <p>The highest-ROI automations I've deployed for clients: lead enrichment, invoice
+                                processing, customer onboarding, reporting, and alert escalation.</p>
+                            <a href="#" class="card-link">Read Article →</a>
+                        </div>
+                    </article>
+
+                    <!-- Post 7 -->
+                    <article class="blog-card" data-category="business">
+                        <div class="blog-card__image">
+                            <div class="placeholder-icon">🌍</div>
+                        </div>
+                        <div class="blog-card__body">
+                            <div class="blog-card__meta">
+                                <span class="tag">Business</span>
+                                <span>Dec 28, 2025</span>
+                                <span>5 min read</span>
+                            </div>
+                            <h3>Pricing AI Services for Global Clients: USD, EUR, GBP Strategy</h3>
+                            <p>How I structure pricing for international clients, handle currency conversion, and
+                                position services to maximize value perception across markets.</p>
+                            <a href="#" class="card-link">Read Article →</a>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- Load More -->
+                <div class="text-center reveal" style="margin-top: var(--space-12);">
+                    <button class="btn btn--secondary btn--lg">Load More Articles</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Newsletter CTA -->
+        <section class="section" style="background: var(--bg-secondary);">
+            <div class="container text-center reveal" style="max-width: 600px;">
+                <span class="section-label">Stay Updated</span>
+                <h2 class="section-title">AI Automation Newsletter</h2>
+                <p class="section-subtitle" style="margin: 0 auto var(--space-8);">
+                    Weekly insights on n8n workflows, RAG systems, and building an AI business. No spam, unsubscribe
+                    anytime.
+                </p>
+                <form style="display: flex; gap: var(--space-3); max-width: 480px; margin: 0 auto;"
+                    onsubmit="event.preventDefault(); this.querySelector('button').textContent='✓ Subscribed!'; this.querySelector('button').style.background='var(--accent)';">
+                    <input type="email" placeholder="your@email.com" required
+                        style="flex: 1; padding: var(--space-3) var(--space-4); border: 1px solid var(--border); border-radius: var(--radius-md); font-family: var(--font-primary); font-size: var(--fs-sm);">
+                    <button type="submit" class="btn btn--primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Have a Topic Suggestion?</h2>
+            <p>I write about what matters to you. Drop me a message with your question or topic idea.</p>
+            <div class="btn-group">
+                <a href="support.html#contact" class="btn btn--primary btn--lg">Suggest a Topic →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">Girish<span>.</span>AI</div>
+                    <p>AI solopreneur building workflow automation and agentic RAG systems for high-value global
+                        clients.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Products</h4>
+                    <a href="products.html">LeadScore AI</a>
+                    <a href="products.html">DocuMind RAG</a>
+                    <a href="products.html">FlowForge Automator</a>
+                    <a href="demo.html">Live Demos</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <a href="case-studies.html">Case Studies</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="support.html">Documentation</a>
+                    <a href="support.html#faq">FAQ</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <a href="support.html#contact">Contact</a>
+                    <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                    <a href="https://github.com" target="_blank">GitHub</a>
+                    <a href="https://twitter.com" target="_blank">Twitter / X</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Girish.AI — All rights reserved.</span>
+                <div class="footer-socials">
+                    <a href="https://linkedin.com" target="_blank" title="LinkedIn">in</a>
+                    <a href="https://github.com" target="_blank" title="GitHub">GH</a>
+                    <a href="https://twitter.com" target="_blank" title="Twitter">X</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

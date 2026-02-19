@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Demos — Try AI Tools Free | Girish.AI</title>
+    <meta name="description"
+        content="Try LeadScore AI, DocuMind RAG, and FlowForge Automator for free. Interactive demos with simulated AI processing.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments) } gtag('js', new Date()); gtag('config', 'G-XXXXXXXXXX');</script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <a href="index.html" class="logo">Girish<span>.</span>AI</a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="demo.html" class="active">Demo</a>
+                <a href="case-studies.html">Case Studies</a>
+                <a href="support.html">Support</a>
+                <a href="blog.html">Blog</a>
+                <a href="support.html#contact" class="btn btn--primary nav-cta">Get in Touch</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Interactive Demos</h1>
+            <p class="subtitle">Experience the power of each tool before you buy. No sign-up required.</p>
+        </div>
+    </section>
+
+    <main>
+        <section class="section">
+            <div class="container">
+
+                <!-- Demo Tabs -->
+                <div class="demo-tabs reveal">
+                    <button class="demo-tab active" data-target="demo-leadscore">📈 LeadScore AI</button>
+                    <button class="demo-tab" data-target="demo-documind">🔍 DocuMind RAG</button>
+                    <button class="demo-tab" data-target="demo-flowforge">⚡ FlowForge Automator</button>
+                </div>
+
+                <!-- Panel 1: LeadScore AI -->
+                <div class="demo-panel active" id="demo-leadscore">
+                    <div class="reveal">
+                        <div style="text-align: center; margin-bottom: var(--space-8);">
+                            <h2 style="font-size: var(--fs-2xl); margin-bottom: var(--space-3);">LeadScore AI Demo</h2>
+                            <p style="color: var(--text-secondary);">Paste a lead's details to see how our 15+ signal
+                                scoring engine rates them.</p>
+                        </div>
+                        <div class="demo-interface">
+                            <div class="demo-toolbar">
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                                <span>leadscore-ai.app — Live Preview</span>
+                            </div>
+                            <div class="demo-body">
+                                <div class="demo-input">
+                                    <h4>Input — Lead Data</h4>
+                                    <textarea rows="12" placeholder="Paste lead data or use sample below...">Company: TechFlow Solutions
+Role: VP of Engineering
+Company Size: 250 employees
+Industry: SaaS / B2B
+Website Visits (30d): 14
+Email Opens (30d): 8
+Content Downloads: 3 whitepapers
+Demo Requested: Yes
+LinkedIn Engagement: Commented on 2 posts
+Budget Authority: Decision Maker
+Tech Stack: HubSpot, Slack, AWS
+Previous Contact: Attended webinar
+Revenue: $12M ARR</textarea>
+                                </div>
+                                <div class="demo-output">
+                                    <h4>Output — Score Analysis</h4>
+                                    <pre><span class="highlight-green">═══════════════════════════════</span>
+<span class="highlight-green">  LEAD SCORE: 87/100 — HOT 🔥</span>
+<span class="highlight-green">═══════════════════════════════</span>
+
+<span class="highlight-blue">▸ Behavioral Signals:</span>    32/35
+  • Website visits (14):     ████████░░ 8/10
+  • Email engagement (8):    ████████░░ 8/10
+  • Content downloads (3):   ██████░░░░ 6/10
+  • Demo requested:          ██████████ 10/10
+
+<span class="highlight-blue">▸ Firmographic Signals:</span>  30/35
+  • Company size (250):      ████████░░ 8/10
+  • Industry fit (SaaS):     ██████████ 10/10
+  • Revenue ($12M):          ████████░░ 8/10
+  • Budget authority:        ██████████ 10/10
+
+<span class="highlight-blue">▸ Engagement Signals:</span>   25/30
+  • Social engagement:       ██████░░░░ 6/10
+  • Previous contact:        ████████░░ 8/10
+  • Recency score:           ██████████ 10/10
+
+<span class="highlight-amber">⚡ RECOMMENDATION:</span>
+Route to Senior AE immediately.
+Schedule demo within 24 hours.
+Flag for enterprise pricing tier.</pre>
+                                </div>
+                            </div>
+                            <div class="demo-actions">
+                                <button class="btn btn--primary demo-run-btn">▶ Run Demo</button>
+                                <a href="products.html" class="btn btn--ghost">View Pricing</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panel 2: DocuMind RAG -->
+                <div class="demo-panel" id="demo-documind">
+                    <div class="reveal">
+                        <div style="text-align: center; margin-bottom: var(--space-8);">
+                            <h2 style="font-size: var(--fs-2xl); margin-bottom: var(--space-3);">DocuMind RAG Demo</h2>
+                            <p style="color: var(--text-secondary);">Ask a question about uploaded documents and see how
+                                agentic RAG finds precise answers.</p>
+                        </div>
+                        <div class="demo-interface">
+                            <div class="demo-toolbar">
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                                <span>documind-rag.app — Live Preview</span>
+                            </div>
+                            <div class="demo-body">
+                                <div class="demo-input">
+                                    <h4>Input — Your Question</h4>
+                                    <textarea rows="4"
+                                        placeholder="Ask a question...">What are the termination clauses in the vendor agreement?</textarea>
+                                    <div style="margin-top: var(--space-4);">
+                                        <h4 style="margin-bottom: var(--space-3);">Uploaded Documents</h4>
+                                        <div
+                                            style="color: rgba(255,255,255,0.5); font-size: var(--fs-sm); font-family: monospace; line-height: 2;">
+                                            📄 vendor_agreement_2024.pdf<br>
+                                            📄 master_services_agreement.docx<br>
+                                            📄 nda_mutual_template.pdf<br>
+                                            📄 sow_project_alpha.pdf<br>
+                                            📄 data_processing_agreement.pdf
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="demo-output">
+                                    <h4>Output — AI Answer</h4>
+                                    <pre><span class="highlight-green">━━━ Answer ━━━━━━━━━━━━━━━━━━</span>
+
+The vendor agreement contains <span class="highlight-blue">three 
+termination clauses</span>:
+
+<span class="highlight-amber">1. Termination for Convenience</span>
+   Either party may terminate with 
+   <span class="highlight-blue">30 days written notice</span>. 
+   (Section 8.1, p.12)
+
+<span class="highlight-amber">2. Termination for Cause</span>
+   Material breach allows termination 
+   after <span class="highlight-blue">15-day cure period</span>.
+   (Section 8.2, p.12-13)
+
+<span class="highlight-amber">3. Automatic Termination</span>
+   Triggered by insolvency, bankruptcy, 
+   or assignment for creditors.
+   (Section 8.3, p.13)
+
+<span class="highlight-green">━━━ Sources ━━━━━━━━━━━━━━━━━</span>
+📄 vendor_agreement_2024.pdf
+   Pages: 12-13, Section 8
+   Confidence: <span class="highlight-green">96%</span></pre>
+                                </div>
+                            </div>
+                            <div class="demo-actions">
+                                <button class="btn btn--primary demo-run-btn">▶ Run Demo</button>
+                                <a href="products.html" class="btn btn--ghost">View Pricing</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panel 3: FlowForge Automator -->
+                <div class="demo-panel" id="demo-flowforge">
+                    <div class="reveal">
+                        <div style="text-align: center; margin-bottom: var(--space-8);">
+                            <h2 style="font-size: var(--fs-2xl); margin-bottom: var(--space-3);">FlowForge Automator
+                                Demo</h2>
+                            <p style="color: var(--text-secondary);">See how n8n workflow templates deploy and execute
+                                in real-time.</p>
+                        </div>
+                        <div class="demo-interface">
+                            <div class="demo-toolbar">
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                                <div class="dot"></div>
+                                <span>flowforge.app — Workflow Editor</span>
+                            </div>
+                            <div class="demo-body">
+                                <div class="demo-input">
+                                    <h4>Input — Select Workflow</h4>
+                                    <div
+                                        style="color: rgba(255,255,255,0.7); font-size: var(--fs-sm); font-family: monospace; line-height: 2.2;">
+                                        <div
+                                            style="padding: 8px 12px; background: rgba(13,148,136,0.2); border-radius: 6px; margin-bottom: 8px; border: 1px solid rgba(13,148,136,0.3);">
+                                            ▶ Lead Enrichment Pipeline
+                                        </div>
+                                        <div
+                                            style="padding: 8px 12px; background: rgba(255,255,255,0.05); border-radius: 6px; margin-bottom: 8px;">
+                                            ○ Email Sequence Automator
+                                        </div>
+                                        <div
+                                            style="padding: 8px 12px; background: rgba(255,255,255,0.05); border-radius: 6px; margin-bottom: 8px;">
+                                            ○ Invoice Processing Bot
+                                        </div>
+                                        <div
+                                            style="padding: 8px 12px; background: rgba(255,255,255,0.05); border-radius: 6px; margin-bottom: 8px;">
+                                            ○ Social Media Scheduler
+                                        </div>
+                                        <div
+                                            style="padding: 8px 12px; background: rgba(255,255,255,0.05); border-radius: 6px;">
+                                            ○ Customer Onboarding Flow
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="demo-output">
+                                    <h4>Output — Execution Log</h4>
+                                    <pre><span class="highlight-green">▶ WORKFLOW: Lead Enrichment Pipeline</span>
+<span class="highlight-blue">  Status: Active | Last run: 2m ago</span>
+
+<span class="highlight-green">Step 1:</span> Webhook Trigger
+  └─ New lead received from HubSpot
+  └─ <span class="highlight-blue">Contact: sarah@techflow.io</span>
+
+<span class="highlight-green">Step 2:</span> Data Enrichment (Clearbit)
+  └─ Company: TechFlow Solutions  
+  └─ Role: VP Engineering
+  └─ Size: 250 employees
+  └─ <span class="highlight-blue">Industry: SaaS</span>
+
+<span class="highlight-green">Step 3:</span> Lead Scoring (AI)
+  └─ Score: <span class="highlight-amber">87/100 — HOT 🔥</span>
+  └─ Signals matched: 12/15
+
+<span class="highlight-green">Step 4:</span> CRM Update
+  └─ HubSpot record updated
+  └─ Stage: Sales Qualified Lead
+  └─ Owner: Assigned to Senior AE
+
+<span class="highlight-green">Step 5:</span> Notification
+  └─ Slack alert sent to #sales
+  └─ Email sent to team lead
+
+<span class="highlight-amber">✓ Completed in 3.2 seconds</span>
+<span class="highlight-blue">  Next execution: Awaiting webhook</span></pre>
+                                </div>
+                            </div>
+                            <div class="demo-actions">
+                                <button class="btn btn--primary demo-run-btn">▶ Run Demo</button>
+                                <a href="products.html" class="btn btn--ghost">View Pricing</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Request Full Access -->
+        <section class="section" style="background: var(--bg-secondary);">
+            <div class="container text-center reveal">
+                <span class="section-label">Ready for the Full Experience?</span>
+                <h2 class="section-title">Get 14 Days Free</h2>
+                <p class="section-subtitle" style="margin: 0 auto var(--space-8);">
+                    Sign up for any product and get full access for 14 days. No credit card required. Cancel anytime.
+                </p>
+                <div class="btn-group" style="justify-content: center;">
+                    <a href="products.html" class="btn btn--primary btn--lg">View Pricing Plans</a>
+                    <a href="support.html#contact" class="btn btn--secondary btn--lg">Request Custom Demo</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Need a Custom Solution?</h2>
+            <p>I build bespoke AI automation systems tailored to your exact business needs.</p>
+            <div class="btn-group">
+                <a href="support.html#contact" class="btn btn--primary btn--lg">Let's Talk →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">Girish<span>.</span>AI</div>
+                    <p>AI solopreneur building workflow automation and agentic RAG systems for high-value global
+                        clients.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Products</h4>
+                    <a href="products.html">LeadScore AI</a>
+                    <a href="products.html">DocuMind RAG</a>
+                    <a href="products.html">FlowForge Automator</a>
+                    <a href="demo.html">Live Demos</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <a href="case-studies.html">Case Studies</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="support.html">Documentation</a>
+                    <a href="support.html#faq">FAQ</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <a href="support.html#contact">Contact</a>
+                    <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                    <a href="https://github.com" target="_blank">GitHub</a>
+                    <a href="https://twitter.com" target="_blank">Twitter / X</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Girish.AI — All rights reserved.</span>
+                <div class="footer-socials">
+                    <a href="https://linkedin.com" target="_blank" title="LinkedIn">in</a>
+                    <a href="https://github.com" target="_blank" title="GitHub">GH</a>
+                    <a href="https://twitter.com" target="_blank" title="Twitter">X</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
